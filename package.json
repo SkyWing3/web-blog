@@ -1,0 +1,32 @@
+{
+  "name": "nextjs-blog-pro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "postinstall": "prisma generate"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "@prisma/client": "latest",
+    "prisma": "latest",
+    "tailwindcss": "3.4.13",
+    "autoprefixer": "latest",
+    "postcss": "latest",
+    "next-auth": "latest",
+    "next-themes": "latest",
+    "bcryptjs": "latest",
+    "@auth/prisma-adapter": "latest",
+    "lucide-react": "latest",
+    "framer-motion": "latest",
+    "react-markdown": "latest",
+    "remark-gfm": "latest",
+    "rehype-raw": "latest",
+    "rehype-highlight": "latest",
+    "zod": "latest"
+  }
+}
